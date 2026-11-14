@@ -445,6 +445,10 @@ needed and nothing is sent anywhere.
 
 Not made by or affiliated with Samsung. "The Frame" is Samsung's name for its TV.
 
+## Shout me a coffee
+
+Smart Frame TV is free. If it made your day a bit easier and you'd like to say thanks, you can [shout me a coffee](https://buy.stripe.com/3cIdR8deM30bexRaYl6Vq0s), any amount you like.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
